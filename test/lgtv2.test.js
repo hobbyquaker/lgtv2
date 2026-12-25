@@ -146,6 +146,7 @@ test('retries registration with an unsigned manifest for webOS 26', async () => 
     assert.equal(registrations[1].payload.manifest.signed, undefined);
     assert.ok(registrations[1].payload.manifest.permissions.includes('CONTROL_INPUT_TEXT'));
     assert.ok(registrations[1].payload.manifest.permissions.includes('CONTROL_MOUSE_AND_KEYBOARD'));
+    assert.ok(registrations[1].payload.manifest.permissions.includes('READ_INSTALLED_APPS'));
     await lgtv.disconnect();
     await tv.close();
 });
