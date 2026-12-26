@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.3 (2026-12-26)
+
+### Security
+
+- Needs `ws` 8.23.4 or later: older 8.x versions could be made to use up the memory by a peer that sends
+  pings without reading the answers
+  ([GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)). The peer here is your own
+  TV, so the practical risk is small; the raised floor replaces a vulnerable `ws` that an existing
+  installation or lockfile still holds.
+
 ## 2.1.2 (2026-12-26)
 
 ### Fixed
