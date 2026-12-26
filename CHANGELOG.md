@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.2 (2026-12-26)
+
+### Fixed
+
+- webOS 26 fallback manifest: request `READ_INSTALLED_APPS` too, so `listLaunchPoints` and `listApps`
+  no longer fail with `401 insufficient permissions` after unsigned pairing. An existing client key
+  worked without pairing again on the TV this was tested on
+  ([#54](https://github.com/hobbyquaker/lgtv2/pull/54), found, fixed and tested by @jeregon1 — thank you!).
+
 ## 2.1.1 (2026-11-25)
 
 ### Added
